@@ -1,0 +1,6 @@
+spacy
+pdfplumber
+docx2txt
+sentence-transformers
+faiss-cpu
+numpy
